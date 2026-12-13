@@ -1,0 +1,13 @@
+{
+  "name": "gestao-edicao-video",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sistema de gestão de projetos de edição de vídeo",
+  "scripts": {
+    "importar": "node scripts/import-csv.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2"
+  }
+}

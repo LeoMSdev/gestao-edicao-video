@@ -1,0 +1,41 @@
+﻿projeto_id,cliente,tipo,editor,inicio,prazo_entrega
+P01,Estúdio de Yoga Prana,Reels,Nina,2026-10-15,2026-10-22
+P02,Estúdio de Yoga Prana,Evento,Gui,2026-09-03,2026-09-19
+P03,Pizzaria Forno a Lenha,Reels,Lara,2026-11-08,2026-11-16
+P04,Estúdio de Yoga Prana,Evento,Theo,2026-11-08,2026-11-16
+P05,Pet Shop Amigo Fiel,Institucional,Lara,2026-09-27,2026-10-11
+P06,Escola Pequeno Saber,Institucional,Lara,2026-09-15,2026-09-30
+P07,Ótica Visão Clara,Institucional,Nina,2026-10-13,2026-10-20
+P08,Pizzaria Forno a Lenha,Institucional,Nina,2026-10-21,2026-10-31
+P09,Floricultura Bela Flor,Evento,Lara,2026-09-24,2026-10-04
+P10,Ótica Visão Clara,Evento,Gui,2026-11-08,2026-11-17
+P11,Estúdio de Yoga Prana,Institucional,Gui,2026-09-19,2026-10-01
+P12,Floricultura Bela Flor,Institucional,Gui,2026-09-03,2026-09-19
+P13,Floricultura Bela Flor,Institucional,Theo,2026-10-27,2026-11-08
+P14,Escola Pequeno Saber,Evento,Gui,2026-09-25,2026-10-03
+P15,Academia Movimento,Institucional,Lara,2026-09-05,2026-09-20
+P16,Academia Movimento,Reels,Lara,2026-09-03,2026-09-19
+P17,Floricultura Bela Flor,Institucional,Theo,2026-09-27,2026-10-08
+P18,Floricultura Bela Flor,Reels,Lara,2026-10-16,2026-10-24
+P19,Academia Movimento,Reels,Gui,2026-11-03,2026-11-17
+P20,Café Grão Fino,Evento,Gui,2026-10-27,2026-11-10
+P21,Ótica Visão Clara,Reels,Lara,2026-09-15,2026-09-29
+P22,Floricultura Bela Flor,Reels,Lara,2026-09-12,2026-09-25
+P23,Ótica Visão Clara,Reels,Theo,2026-09-21,2026-09-29
+P24,Floricultura Bela Flor,Reels,Nina,2026-09-22,2026-10-03
+P25,Ótica Visão Clara,Institucional,Gui,2026-10-20,2026-11-05
+P26,Ótica Visão Clara,Institucional,Nina,2026-10-12,2026-10-22
+P27,Ótica Visão Clara,Evento,Nina,2026-11-07,2026-11-23
+P28,Floricultura Bela Flor,Reels,Lara,2026-09-24,2026-10-05
+P29,Academia Movimento,Institucional,Lara,2026-09-16,2026-09-24
+P30,Floricultura Bela Flor,Evento,Theo,2026-09-08,2026-09-18
+P31,Estúdio de Yoga Prana,Institucional,Theo,2026-10-17,2026-10-29
+P32,Pizzaria Forno a Lenha,Institucional,Gui,2026-09-24,2026-10-07
+P33,Estúdio de Yoga Prana,Institucional,Gui,2026-11-09,2026-11-25
+P34,Academia Movimento,Reels,Theo,2026-09-29,2026-10-06
+P35,Pet Shop Amigo Fiel,Reels,Gui,2026-10-31,2026-11-13
+P36,Café Grão Fino,Reels,Lara,2026-10-04,2026-10-15
+P37,Ótica Visão Clara,Reels,Gui,2026-11-10,2026-11-19
+P38,Ótica Visão Clara,Evento,Lara,2026-10-02,2026-10-18
+P39,Estúdio de Yoga Prana,Institucional,Theo,2026-11-07,2026-11-17
+P40,Pizzaria Forno a Lenha,Evento,Nina,2026-10-08,2026-10-18
