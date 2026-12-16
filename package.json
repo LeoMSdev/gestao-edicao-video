@@ -4,10 +4,15 @@
   "private": true,
   "description": "Sistema de gestão de projetos de edição de vídeo",
   "scripts": {
+    "start": "node src/server.js",
     "importar": "node scripts/import-csv.js",
     "test": "node --test"
   },
   "dependencies": {
-    "better-sqlite3": "^12.6.2"
+    "better-sqlite3": "^12.6.2",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
   }
 }
