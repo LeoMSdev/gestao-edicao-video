@@ -2,10 +2,12 @@
 
 const express = require('express');
 const { criarRouterProjetos } = require('./projetos');
+const { criarRouterAlertas } = require('./alertas');
 
 function criarRouterApi(db) {
   const router = express.Router();
   router.use('/projetos', criarRouterProjetos(db));
+  router.use(criarRouterAlertas(db));
   return router;
 }
 
